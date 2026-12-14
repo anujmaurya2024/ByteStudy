@@ -1,10 +1,20 @@
-# BytePath
+# ByteStudy — Academic Planner & Career Guidance
 
-BytePath is a student academic planner and career guidance platform. The repository is split into two applications:
+ByteStudy (called BytePath in earlier documentation) combines student academic planning with career guidance. It demonstrates a React client backed by a layered Spring Boot REST API, JWT authentication, persistence and OpenAPI documentation. The repository is split into two applications:
 
 ```text
 backend/     Spring Boot REST API, security, persistence, and business logic
 frontend/    React + Vite web application
+```
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[React client] --> B[Spring Boot REST API]
+  B --> C[Service layer]
+  C --> D[JPA repositories]
+  D --> E[(Database)]
 ```
 
 ## Prerequisites
@@ -14,6 +24,12 @@ frontend/    React + Vite web application
 - Maven 3.9+
 
 ## Run locally
+
+```bash
+git clone https://github.com/anujmaurya2024/ByteStudy.git
+cd ByteStudy
+```
+
 
 ### Backend
 
